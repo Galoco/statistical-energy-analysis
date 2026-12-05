@@ -60,3 +60,7 @@ statistical-energy-analysis-private/
 ```
 
 The drafts and figures can be requested by email: **gcofone@fi.uba.ar**. Third-party material is not shared.
+
+## About this repository
+
+Claude (Anthropic's AI assistant) may appear in this repository's contributor list because it was used in 2026 to organize the files and prepare them for GitHub. The project work itself was done by the authors listed above.
